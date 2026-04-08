@@ -1,0 +1,101 @@
+ # constant: accessing a specific elemnt in array it takes constant time (O(1))
+
+
+# O(n)
+array =[1,2,3,4,]
+for element in array:
+    print(element)
+    # linear time since it is visiting every element of array
+
+
+# O(logN) logarithmic array    
+
+arrray=[1,2,3,4]
+for index in range (0,len(array),3):
+  print(array(index))
+#  logarithmic time since it is visiting only some element 
+
+
+# O(N^2)-quadratic value
+
+array =[1,2,3,4,5]
+
+for x in array:
+   for y in arrray:
+      print(x,y)
+#can access single elememt once twice thrice   
+
+# O(2^n) :Exponential Time
+
+def fibonacci(n):
+   if n<=1:
+      return fibonacci (n-1) + fibonacci
+
+
+# Stack using list:
+# -Easy tp Not Implemented
+# -speed problem when it grows 
+
+
+# stack using linked list:
+# -fast performance
+# -no speed problem
+
+
+# o(1)=constant time
+# array = [1,2,3,4,5]
+# array[0]
+# It takes consatnt time to acess first element
+
+# o(N)=linear
+# array = [1,2,3,4,5]
+# for element in array:
+#     print(element)
+# Linear time since it is visiting ever element of array
+
+# o(LogN)-logartithm
+# array = [1,2,3,4,5]
+# for index in range(0,len(array),3):
+#     print(array(index))
+# logarithmic time since it is visiting only some elements
+
+# o(N^2)-Quadratic
+# array=[1,2,3,4,5]
+# for x in array:
+#     for y in array:
+#         print(x,y)
+# looking for every index in the array twice        
+
+# o(2^)-exponential
+# def fibonacci(n):
+#     if n <=1:
+#         return n
+#     return fibonacci(n-10)+ fibonacci(n-2)
+# double recursion in fibonacci
+
+
+#                                 Time Complexity        Space Complexity
+# create stack                      o(1)                   o(1)
+# push                              o(1)/o(n^2)            o(1)             
+# pop                               o(1)                   o(1)
+# peek                              o(1)                   o(1)
+# isEmpty                           o(1)                   o(1) 
+# Delete Entire Stack               o(1)                   o(1)
+
+
+# Stack is implements in 2 ways-array(list in python) and linkedlist
+# list is less better(easy to implement,speed problem is not easy)
+# linklist is better(fast performance,implementation is not easy)
+
+# Queue is implemented in 2 ways-list and linked list
+# list(esay to implement,speed performance when it grows)
+# linkedlist(fast peformance,implementation is not easy)
+
+
+#                                 Time Complexity        Space Complexity
+# create Queue                      o(1)                   o(1)
+# Enqueue                           o(n)                   o(1)             
+# Dequeue                           o(n)                   o(1)
+# peek                              o(1)                   o(1)
+# isEmpty                           o(1)                   o(1) 
+# Delete Entire Queue               o(1)                   o(1)
